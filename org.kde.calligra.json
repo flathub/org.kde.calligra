@@ -171,8 +171,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://sourceforge.net/projects/libwpd/files/librevenge/librevenge-0.0.6/librevenge-0.0.6.tar.xz",
-                    "sha256": "19eacf5ce55d7fe6a990a45142589cdf7da0c7b68701797f133482cb44f189fa",
+                    "url": "https://sourceforge.net/projects/libwpd/files/librevenge/librevenge-0.0.7/librevenge-0.0.7.tar.xz",
+                    "sha256": "8ffaf60e29ba53a2becb662502987044d718cd5a79ee0dee173a8839b0f31360",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 16780,
@@ -193,8 +193,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://sourceforge.net/projects/libwpd/files/libodfgen/libodfgen-0.1.8/libodfgen-0.1.8.tar.xz",
-                    "sha256": "55200027fd46623b9bdddd38d275e7452d1b0ff8aeddcad6f9ae6dc25f610625",
+                    "url": "https://sourceforge.net/projects/libwpd/files/libodfgen/libodfgen-0.1.9/libodfgen-0.1.9.tar.xz",
+                    "sha256": "b68ec10c23b8ac7abed8dfeb181b8592714c1e5bd33997ced0ee8bd6c4612bc5",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 15131,
@@ -219,8 +219,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://dev-www.libreoffice.org/src/libvisio/libvisio-0.1.11.tar.xz",
-                    "sha256": "2a6efd40b6d9dbcb70fba3be53112366882ba97b57151df3698dfa478c8d8dd3",
+                    "url": "https://dev-www.libreoffice.org/src/libvisio/libvisio-0.1.12.tar.xz",
+                    "sha256": "f59fa2e3baf95475256fe84ea0aa1214f43940bae94424f4026b2d633933df01",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 1757,
@@ -285,8 +285,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://downloads.sourceforge.net/project/libwps/libwps/libwps-0.4.14/libwps-0.4.14.tar.xz",
-                    "sha256": "365b968e270e85a8469c6b160aa6af5619a4e6c995dbb04c1ecc1b4dd13e80de",
+                    "url": "https://downloads.sourceforge.net/project/libwps/libwps/libwps-0.4.15/libwps-0.4.15.tar.xz",
+                    "sha256": "5b29f1ccd5a0f0737d0f8ff49a1f1c01f5988833c028e7882525136c40674ccc",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 1763,
@@ -309,8 +309,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/calligra-26.08.3.tar.xz",
-                    "sha256": "4338a27722d23be7f96cb0cb6fbc0fd523510597cbf28897b47ecfa81e944ab4",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/calligra-26.12.0.tar.xz",
+                    "sha256": "72390c0ed63a0c59cc836d3eaf7eb1aaee960812d73d514e3d10513777f6c7c9",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
